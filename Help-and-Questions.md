@@ -6,4 +6,4 @@ In case a node encountered an error, another file, **"not_completed"** is genera
 
 # Running SynerClust on an extended dataset
 
-Simply rerun SynerClust as you did on the firsrt dataset, but set the working directory to the same one as the first run.
+Simply rerun SynerClust as you did on the first dataset, but set the working directory to the same one as the first run.
