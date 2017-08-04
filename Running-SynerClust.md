@@ -1,0 +1,3 @@
+As SynerClust processes each internal node of the phylogeny independently, it can be run either in series or in parallel.
+
+We provide a way of running SynerClust with a single command both in [[series (for a single machine)|Single Machine]] and in [[parallel on a UGE cluster|UGE Cluster]]. If you have a different type of cluster which you wish to parallelize the run on, there is a [[3-step method|Other Clusters]] to do so using bash scripts. You can also [[edit the template|Job Template Editing]] used for jobs submissions scripts.
