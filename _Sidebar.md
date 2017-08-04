@@ -3,5 +3,5 @@
 * [[Running SynerClust|Running SynerClust]]
     * [[Single Machine|Single Machine]]
     * [[UGE Cluster|UGE Cluster]]
-    * [[Other Clusters|Other Clusters]]
+    * [[Other Clusters|Other Clusters (step by step)]]
         * [[Job Template Editing|Job Template Editing]]
