@@ -14,5 +14,7 @@ Already included:
 
 # Installation
 
+[Download SynerClust](https://github.com/SynerClust/SynerClust/releases)
+
 To install SynerClust, simply run the install script. If BLAST+ is already in your path, you don't need to use the -e option.
 <pre><code>python INSTALL.py [-e /absolute/path/to/blast/bin/]</code></pre>
