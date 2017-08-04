@@ -4,3 +4,4 @@
     * [[Single Machine|Single Machine]]
     * [[UGE Cluster|UGE Cluster]]
     * [[Other Clusters|Other Clusters]]
+        * [[Job Template Editing|Job Template Editing]]
