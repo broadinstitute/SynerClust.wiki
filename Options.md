@@ -9,6 +9,9 @@ List of Parameters and their meaning
 **-w WORKING_DIR, --working WORKING_DIR**  
 &nbsp;&nbsp;&nbsp;&nbsp;Complete path to the working directory for this analysis. **(Required)**
 
+**-n, --num_cores**  
+&nbsp;&nbsp;&nbsp;&nbsp;The number of cores used. (default = 4)
+
 **--run {none,single,uger}**  
 &nbsp;&nbsp;&nbsp;&nbsp;Specify if you want all computation to be run directly. Use "single" to run the local machine or "uger" to submit to the UGE grid.
 
@@ -27,6 +30,9 @@ List of Parameters and their meaning
 **-qt, --queue-threshold**
 &nbsp;&nbsp;&nbsp;&nbsp;Level threshold to determine whether to use the short or long queue (unused if not run in UGER mode)(default = 25)
 
+**-nmin, --min-num-threads**
+If specified, only the root will use as many threads as provided in -n and other nodes will use less based on how far from the root they are. This is the minimal number of threads used for other nodes.
+
 **-m, --min_best_hit**  
 &nbsp;&nbsp;&nbsp;&nbsp;Minimal % of match length for Blastp hits compared to best one. (default = 0.8)
 
@@ -38,9 +44,6 @@ List of Parameters and their meaning
 
 **-N, --newick_tag**  
 &nbsp;&nbsp;&nbsp;&nbsp;Output file for the newick tree using tag names and number of genomes as distances. (default = genomes/coded_tree.nwk)
-
-**-n, --num_cores**  
-&nbsp;&nbsp;&nbsp;&nbsp;The number of cores used. (default = 4)
 
 **-F, --min_syntenic_fraction**  
 &nbsp;&nbsp;&nbsp;&nbsp;Minimum common syntenic fraction required for two genes from the same species to be considered paralogs, range [0.0,1.0]. (default = 0.7)
