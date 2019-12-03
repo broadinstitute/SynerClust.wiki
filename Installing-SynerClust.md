@@ -4,7 +4,7 @@ Required:
 
 * [Python-2.7.x](https://www.python.org/downloads/)
 * [NumPy (Python package)](https://www.scipy.org/scipylib/download.html)
-* [NetworkX (Python package)](https://pypi.python.org/pypi/networkx/)
+* [NetworkX 1.7 - 1.11 (Python package, 2.X not supported)](https://pypi.python.org/pypi/networkx/1.11)
 * [BLAST+ (tested with v2.6.0)](ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/)
 
 Already included:
